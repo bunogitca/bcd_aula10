@@ -14,10 +14,10 @@
 ## (MER / DER)
 
 ### Modelo Lógico (MER / DER)
-![MER DER Lógico](./Imagens/mer_der_logico.png)
+![MER DER Lógico](./img1.png)
 
 ### Modelo Conceitual (MER / DER)
-![MER DER Conceitual](./Imagens/mer_der_conceitual.png)
+![MER DER Conceitual](./img2.png)
 
 ---
 
